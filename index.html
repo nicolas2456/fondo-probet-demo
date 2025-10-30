@@ -1,0 +1,1407 @@
+<!DOCTYPE html>
+<html>
+<head>
+            <style>.lw { font-size: 60px; }</style>
+        </head>
+        <body>
+            
+
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fondo ProBet - Convierte tu Talento en Ingresos Reales</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;900&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --negro: #0a0a0a;
+            --negro-card: #141414;
+            --verde: #00FF88;
+            --dorado: #D4AF37;
+            --blanco: #ffffff;
+            --gris: #b0b0b0;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: var(--negro);
+            color: var(--blanco);
+            overflow-x: hidden;
+            line-height: 1.6;
+        }
+
+        /* NAVEGACIÓN */
+        nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: rgba(10, 10, 10, 0.95);
+            backdrop-filter: blur(10px);
+            z-index: 1000;
+            padding: 1rem 5%;
+            border-bottom: 1px solid rgba(0, 255, 136, 0.1);
+        }
+
+        .nav-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.8rem;
+            font-weight: 900;
+            color: var(--blanco);
+            text-decoration: none;
+        }
+
+        .logo span {
+            color: var(--verde);
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            list-style: none;
+        }
+
+        .nav-links a {
+            color: var(--gris);
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: var(--verde);
+        }
+
+        .cta-nav {
+            background: linear-gradient(135deg, var(--verde), #00cc6f);
+            padding: 0.7rem 1.8rem;
+            border-radius: 50px;
+            color: var(--negro);
+            font-weight: 700;
+            text-decoration: none;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .cta-nav:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 30px rgba(0, 255, 136, 0.4);
+        }
+
+        .menu-toggle {
+            display: none;
+            flex-direction: column;
+            cursor: pointer;
+        }
+
+        .menu-toggle span {
+            width: 25px;
+            height: 3px;
+            background: var(--verde);
+            margin: 3px 0;
+            transition: 0.3s;
+        }
+
+        /* HERO SECTION */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 8rem 5% 4rem;
+            background: radial-gradient(ellipse at top, rgba(0, 255, 136, 0.15), transparent 50%),
+                        radial-gradient(ellipse at bottom, rgba(212, 175, 55, 0.1), transparent 50%);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -20%;
+            width: 800px;
+            height: 800px;
+            background: radial-gradient(circle, rgba(0, 255, 136, 0.1), transparent 70%);
+            border-radius: 50%;
+            animation: pulse 8s ease-in-out infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); opacity: 0.5; }
+            50% { transform: scale(1.2); opacity: 0.3; }
+        }
+
+        .hero-content {
+            max-width: 1200px;
+            text-align: center;
+            z-index: 1;
+        }
+
+        .hero-badge {
+            display: inline-block;
+            background: rgba(0, 255, 136, 0.1);
+            border: 1px solid var(--verde);
+            padding: 0.5rem 1.5rem;
+            border-radius: 50px;
+            color: var(--verde);
+            font-weight: 600;
+            margin-bottom: 2rem;
+            animation: fadeInDown 1s ease-out;
+        }
+
+        @keyframes fadeInDown {
+            from {
+                opacity: 0;
+                transform: translateY(-20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            font-weight: 900;
+            margin-bottom: 1.5rem;
+            line-height: 1.2;
+            background: linear-gradient(135deg, var(--blanco), var(--verde));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            animation: fadeInUp 1s ease-out 0.2s both;
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .hero p {
+            font-size: 1.3rem;
+            color: var(--gris);
+            margin-bottom: 3rem;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+            animation: fadeInUp 1s ease-out 0.4s both;
+        }
+
+        .hero-cta {
+            display: inline-block;
+            background: linear-gradient(135deg, var(--verde), #00cc6f);
+            padding: 1.2rem 3rem;
+            border-radius: 50px;
+            color: var(--negro);
+            font-weight: 700;
+            font-size: 1.1rem;
+            text-decoration: none;
+            transition: transform 0.3s, box-shadow 0.3s;
+            animation: fadeInUp 1s ease-out 0.6s both;
+        }
+
+        .hero-cta:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 15px 40px rgba(0, 255, 136, 0.5);
+        }
+
+        .hero-stats {
+            display: flex;
+            justify-content: center;
+            gap: 4rem;
+            margin-top: 4rem;
+            animation: fadeInUp 1s ease-out 0.8s both;
+        }
+
+        .stat-item {
+            text-align: center;
+        }
+
+        .stat-number {
+            font-size: 2.5rem;
+            font-weight: 900;
+            color: var(--verde);
+            display: block;
+        }
+
+        .stat-label {
+            color: var(--gris);
+            font-size: 0.9rem;
+            margin-top: 0.5rem;
+        }
+
+        /* SECCIÓN GENÉRICA */
+        section {
+            padding: 5rem 5%;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 4rem;
+        }
+
+        .section-badge {
+            display: inline-block;
+            background: rgba(212, 175, 55, 0.1);
+            border: 1px solid var(--dorado);
+            padding: 0.4rem 1.2rem;
+            border-radius: 50px;
+            color: var(--dorado);
+            font-weight: 600;
+            font-size: 0.9rem;
+            margin-bottom: 1rem;
+        }
+
+        .section-header h2 {
+            font-size: 2.8rem;
+            font-weight: 900;
+            margin-bottom: 1rem;
+        }
+
+        .section-header p {
+            font-size: 1.2rem;
+            color: var(--gris);
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        /* QUÉ ES PROBET */
+        .about-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .about-card {
+            background: var(--negro-card);
+            padding: 2.5rem;
+            border-radius: 20px;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            transition: transform 0.3s, border-color 0.3s;
+        }
+
+        .about-card:hover {
+            transform: translateY(-5px);
+            border-color: var(--verde);
+        }
+
+        .about-card i {
+            font-size: 3rem;
+            color: var(--verde);
+            margin-bottom: 1.5rem;
+        }
+
+        .about-card h3 {
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+            color: var(--blanco);
+        }
+
+        .about-card p {
+            color: var(--gris);
+            line-height: 1.8;
+        }
+
+        /* BENEFICIOS */
+        .benefits-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+        }
+
+        .benefit-card {
+            background: linear-gradient(135deg, rgba(0, 255, 136, 0.05), rgba(0, 255, 136, 0.02));
+            padding: 2rem;
+            border-radius: 15px;
+            border: 1px solid rgba(0, 255, 136, 0.2);
+            text-align: center;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .benefit-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0, 255, 136, 0.2);
+        }
+
+        .benefit-card i {
+            font-size: 2.5rem;
+            color: var(--verde);
+            margin-bottom: 1rem;
+        }
+
+        .benefit-card h3 {
+            font-size: 1.3rem;
+            margin-bottom: 0.8rem;
+        }
+
+        .benefit-card p {
+            color: var(--gris);
+            font-size: 0.95rem;
+        }
+
+        /* PLANES */
+        .planes-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .plan-card {
+            background: var(--negro-card);
+            padding: 2.5rem 2rem;
+            border-radius: 20px;
+            border: 2px solid rgba(255, 255, 255, 0.05);
+            text-align: center;
+            transition: transform 0.3s, border-color 0.3s, box-shadow 0.3s;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .plan-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: linear-gradient(90deg, var(--verde), var(--dorado));
+            transform: scaleX(0);
+            transition: transform 0.3s;
+        }
+
+        .plan-card:hover {
+            transform: translateY(-10px);
+            border-color: var(--verde);
+            box-shadow: 0 20px 50px rgba(0, 255, 136, 0.3);
+        }
+
+        .plan-card:hover::before {
+            transform: scaleX(1);
+        }
+
+        .plan-card.recommended {
+            border-color: var(--dorado);
+            background: linear-gradient(135deg, rgba(212, 175, 55, 0.1), var(--negro-card));
+        }
+
+        .recommended-badge {
+            position: absolute;
+            top: 20px;
+            right: -30px;
+            background: var(--dorado);
+            color: var(--negro);
+            padding: 0.3rem 2.5rem;
+            font-weight: 700;
+            font-size: 0.8rem;
+            transform: rotate(45deg);
+        }
+
+        .plan-name {
+            font-size: 1.2rem;
+            color: var(--gris);
+            margin-bottom: 1rem;
+            font-weight: 600;
+        }
+
+        .plan-capital {
+            font-size: 2.5rem;
+            font-weight: 900;
+            color: var(--verde);
+            margin-bottom: 0.5rem;
+        }
+
+        .plan-cost {
+            font-size: 1.1rem;
+            color: var(--gris);
+            margin-bottom: 2rem;
+        }
+
+        .plan-cost span {
+            color: var(--dorado);
+            font-weight: 700;
+        }
+
+        .plan-features {
+            list-style: none;
+            margin-bottom: 2rem;
+            text-align: left;
+        }
+
+        .plan-features li {
+            color: var(--gris);
+            padding: 0.7rem 0;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        .plan-features i {
+            color: var(--verde);
+            margin-right: 0.8rem;
+        }
+
+        .plan-btn {
+            display: block;
+            width: 100%;
+            padding: 1rem;
+            background: transparent;
+            border: 2px solid var(--verde);
+            color: var(--verde);
+            border-radius: 50px;
+            font-weight: 700;
+            text-decoration: none;
+            transition: background 0.3s, color 0.3s;
+        }
+
+        .plan-btn:hover {
+            background: var(--verde);
+            color: var(--negro);
+        }
+
+        /* REQUISITOS */
+        .requisitos-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .requisito-card {
+            background: var(--negro-card);
+            padding: 2rem;
+            border-radius: 15px;
+            border-left: 4px solid var(--dorado);
+            transition: transform 0.3s;
+        }
+
+        .requisito-card:hover {
+            transform: translateX(10px);
+        }
+
+        .requisito-card .number {
+            font-size: 2rem;
+            font-weight: 900;
+            color: var(--dorado);
+            margin-bottom: 1rem;
+        }
+
+        .requisito-card h3 {
+            font-size: 1.3rem;
+            margin-bottom: 0.8rem;
+        }
+
+        .requisito-card p {
+            color: var(--gris);
+            font-size: 0.95rem;
+        }
+
+        /* ESCALAMIENTO */
+        .escalamiento-table {
+            background: var(--negro-card);
+            border-radius: 20px;
+            overflow: hidden;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            margin-top: 3rem;
+        }
+
+        .escalamiento-table table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        .escalamiento-table thead {
+            background: linear-gradient(135deg, rgba(0, 255, 136, 0.2), rgba(0, 255, 136, 0.05));
+        }
+
+        .escalamiento-table th {
+            padding: 1.5rem 1rem;
+            text-align: left;
+            color: var(--verde);
+            font-weight: 700;
+            font-size: 0.95rem;
+        }
+
+        .escalamiento-table td {
+            padding: 1.5rem 1rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+            color: var(--gris);
+        }
+
+        .escalamiento-table tbody tr {
+            transition: background 0.3s;
+        }
+
+        .escalamiento-table tbody tr:hover {
+            background: rgba(0, 255, 136, 0.05);
+        }
+
+        .nivel-badge {
+            background: rgba(212, 175, 55, 0.2);
+            color: var(--dorado);
+            padding: 0.3rem 0.8rem;
+            border-radius: 20px;
+            font-weight: 600;
+            font-size: 0.9rem;
+        }
+
+        .capital-cell {
+            color: var(--verde);
+            font-weight: 700;
+            font-size: 1.1rem;
+        }
+
+        /* PROGRAMA REFERIDOS */
+        .referidos-content {
+            background: linear-gradient(135deg, rgba(212, 175, 55, 0.1), rgba(0, 255, 136, 0.05));
+            padding: 3rem;
+            border-radius: 20px;
+            border: 1px solid var(--dorado);
+            text-align: center;
+            margin-top: 3rem;
+        }
+
+        .referidos-content h3 {
+            font-size: 2rem;
+            color: var(--dorado);
+            margin-bottom: 1rem;
+        }
+
+        .referidos-steps {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 2rem;
+            margin: 3rem 0;
+            flex-wrap: wrap;
+        }
+
+        .step-item {
+            text-align: center;
+            max-width: 200px;
+        }
+
+        .step-icon {
+            width: 80px;
+            height: 80px;
+            background: var(--negro-card);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 1rem;
+            border: 2px solid var(--dorado);
+        }
+
+        .step-icon i {
+            font-size: 2rem;
+            color: var(--dorado);
+        }
+
+        .step-arrow {
+            font-size: 2rem;
+            color: var(--verde);
+        }
+
+        /* CTA FINAL */
+        .cta-final {
+            background: linear-gradient(135deg, rgba(0, 255, 136, 0.15), rgba(212, 175, 55, 0.1));
+            padding: 5rem 3rem;
+            border-radius: 30px;
+            text-align: center;
+            margin: 5rem 0;
+            border: 1px solid rgba(0, 255, 136, 0.3);
+        }
+
+        .cta-final h2 {
+            font-size: 3rem;
+            font-weight: 900;
+            margin-bottom: 1.5rem;
+        }
+
+        .cta-final p {
+            font-size: 1.3rem;
+            color: var(--gris);
+            margin-bottom: 2rem;
+        }
+
+        .cta-final-btn {
+            display: inline-block;
+            background: linear-gradient(135deg, var(--verde), #00cc6f);
+            padding: 1.5rem 4rem;
+            border-radius: 50px;
+            color: var(--negro);
+            font-weight: 900;
+            font-size: 1.2rem;
+            text-decoration: none;
+            text-transform: uppercase;
+            transition: transform 0.3s, box-shadow 0.3s;
+            letter-spacing: 1px;
+        }
+
+        .cta-final-btn:hover {
+            transform: scale(1.05);
+            box-shadow: 0 20px 50px rgba(0, 255, 136, 0.6);
+        }
+
+        /* FAQ */
+        .faq-container {
+            max-width: 900px;
+            margin: 3rem auto 0;
+        }
+
+        .faq-item {
+            background: var(--negro-card);
+            margin-bottom: 1rem;
+            border-radius: 15px;
+            overflow: hidden;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        .faq-question {
+            padding: 1.5rem 2rem;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            transition: background 0.3s;
+        }
+
+        .faq-question:hover {
+            background: rgba(0, 255, 136, 0.05);
+        }
+
+        .faq-question h4 {
+            font-size: 1.1rem;
+            font-weight: 600;
+        }
+
+        .faq-question i {
+            color: var(--verde);
+            transition: transform 0.3s;
+        }
+
+        .faq-item.active .faq-question i {
+            transform: rotate(180deg);
+        }
+
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s, padding 0.3s;
+        }
+
+        .faq-item.active .faq-answer {
+            max-height: 500px;
+            padding: 0 2rem 1.5rem 2rem;
+        }
+
+        .faq-answer p {
+            color: var(--gris);
+            line-height: 1.8;
+        }
+
+        /* FOOTER */
+        footer {
+            background: var(--negro-card);
+            padding: 3rem 5% 2rem;
+            border-top: 1px solid rgba(0, 255, 136, 0.1);
+        }
+
+        .footer-content {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 3rem;
+            margin-bottom: 2rem;
+        }
+
+        .footer-section h3 {
+            font-size: 1.3rem;
+            margin-bottom: 1.5rem;
+            color: var(--verde);
+        }
+
+        .footer-section p,
+        .footer-section a {
+            color: var(--gris);
+            text-decoration: none;
+            display: block;
+            margin-bottom: 0.8rem;
+            transition: color 0.3s;
+        }
+
+        .footer-section a:hover {
+            color: var(--verde);
+        }
+
+        .social-icons {
+            display: flex;
+            gap: 1rem;
+            margin-top: 1rem;
+        }
+
+        .social-icons a {
+            width: 40px;
+            height: 40px;
+            background: rgba(0, 255, 136, 0.1);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--verde);
+            transition: background 0.3s, transform 0.3s;
+        }
+
+        .social-icons a:hover {
+            background: var(--verde);
+            color: var(--negro);
+            transform: translateY(-3px);
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+            color: var(--gris);
+            font-size: 0.9rem;
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 768px) {
+            .nav-links {
+                position: fixed;
+                left: -100%;
+                top: 70px;
+                flex-direction: column;
+                background: rgba(10, 10, 10, 0.98);
+                width: 100%;
+                text-align: center;
+                transition: 0.3s;
+                padding: 2rem 0;
+                border-top: 1px solid rgba(0, 255, 136, 0.2);
+            }
+
+            .nav-links.active {
+                left: 0;
+            }
+
+            .menu-toggle {
+                display: flex;
+            }
+
+            .hero h1 {
+                font-size: 2.2rem;
+            }
+
+            .hero p {
+                font-size: 1.1rem;
+            }
+
+            .hero-stats {
+                flex-direction: column;
+                gap: 2rem;
+            }
+
+            .section-header h2 {
+                font-size: 2rem;
+            }
+
+            .cta-final h2 {
+                font-size: 2rem;
+            }
+
+            .escalamiento-table {
+                overflow-x: auto;
+            }
+
+            .escalamiento-table table {
+                min-width: 600px;
+            }
+
+            .step-arrow {
+                display: none;
+            }
+        }
+
+        /* ANIMACIONES DE SCROLL */
+        .fade-in {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+        }
+
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+
+
+
+    <!-- NAVEGACIÓN -->
+    <nav>
+        <div class="nav-container">
+            <a href="#" class="logo">Fondo<span>ProBet</span></a>
+            <ul class="nav-links">
+                <li><a href="#que-es">Qué es</a></li>
+                <li><a href="#beneficios">Beneficios</a></li>
+                <li><a href="#planes">Planes</a></li>
+                <li><a href="#requisitos">Requisitos</a></li>
+                <li><a href="#faq">FAQ</a></li>
+            </ul>
+            <a href="https://t.me/fondoprobet" class="cta-nav">Hacer la Prueba</a>
+            <div class="menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero">
+        <div class="hero-content">
+            <div class="hero-badge">🏆 Convocatoria Abierta 2025</div>
+            <h1>Convierte tu Talento Deportivo en Ingresos Reales</h1>
+            <p>Primer programa de fondeo profesional para pronosticadores deportivos en Colombia. Demuestra tu disciplina y recibe capital real para operar sin arriesgar tu dinero.</p>
+            <a href="https://t.me/fondoprobet" class="hero-cta">QUIERO HACER LA PRUEBA <i class="fas fa-arrow-right"></i></a>
+            
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <span class="stat-number">30</span>
+                    <span class="stat-label">Días de Evaluación</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">3%</span>
+                    <span class="stat-label">Meta Diaria</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">40%</span>
+                    <span class="stat-label">Tu Participación</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- QUÉ ES PROBET -->
+    <section id="que-es">
+        <div class="section-header fade-in">
+            <span class="section-badge">PROGRAMA EXCLUSIVO</span>
+            <h2>¿Qué es el Fondo ProBet?</h2>
+            <p>El primer programa de fondeo profesional que transforma tu pasión por el deporte en una verdadera profesión con ingresos semanales garantizados</p>
+        </div>
+
+        <div class="about-grid">
+            <div class="about-card fade-in">
+                <i class="fas fa-shield-alt"></i>
+                <h3>Transparencia Total</h3>
+                <p>Operamos con los más altos estándares de verificación. Todas las operaciones se realizan en Rushbet Colombia con auditoría diaria en tiempo real.</p>
+            </div>
+            <div class="about-card fade-in">
+                <i class="fas fa-money-bill-wave"></i>
+                <h3>Capital Real</h3>
+                <p>Si superas la evaluación, te fondeamos con capital real desde $5 hasta $100 millones COP. Opera sin arriesgar tu propio dinero.</p>
+            </div>
+            <div class="about-card fade-in">
+                <i class="fas fa-chart-line"></i>
+                <h3>Rentabilidad Profesional</h3>
+                <p>Tu única misión: ganar de forma responsable, demostrar resultados verificables y cobrar tus utilidades cada semana. Metodología profesional que funciona.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- BENEFICIOS -->
+    <section id="beneficios">
+        <div class="section-header fade-in">
+            <span class="section-badge">VENTAJAS EXCLUSIVAS</span>
+            <h2>Beneficios de Ser Pronosticador Fondeado</h2>
+            <p>Convierte tu talento innato en una profesión consolidada y rentable</p>
+        </div>
+
+        <div class="benefits-grid">
+            <div class="benefit-card fade-in">
+                <i class="fas fa-wallet"></i>
+                <h3>Retiros Semanales</h3>
+                <p>Cobra tu 40% cada lunes sin restricciones ni complicaciones administrativas</p>
+            </div>
+            <div class="benefit-card fade-in">
+                <i class="fas fa-home"></i>
+                <h3>Trabajo Remoto</h3>
+                <p>Opera desde casa o cualquier lugar del país con total flexibilidad horaria</p>
+            </div>
+            <div class="benefit-card fade-in">
+                <i class="fas fa-shield-check"></i>
+                <h3>Sin Riesgo Personal</h3>
+                <p>No necesitas capital propio una vez aprobado, solo pasar la prueba inicial</p>
+            </div>
+            <div class="benefit-card fade-in">
+                <i class="fas fa-gift"></i>
+                <h3>Bonos Especiales</h3>
+                <p>Bonificaciones por consistencia y escalamiento progresivo de capital</p>
+            </div>
+            <div class="benefit-card fade-in">
+                <i class="fas fa-rocket"></i>
+                <h3>Escalamiento</h3>
+                <p>Tu participación puede aumentar hasta 60% al mantener consistencia comprobada</p>
+            </div>
+            <div class="benefit-card fade-in">
+                <i class="fas fa-infinity"></i>
+                <h3>Libertad Financiera</h3>
+                <p>Ingresos basados en resultados verificables, no en horas trabajadas</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- PLANES -->
+    <section id="planes">
+        <div class="section-header fade-in">
+            <span class="section-badge">ELIGE TU NIVEL</span>
+            <h2>Planes Disponibles de Fondeo</h2>
+            <p>Selecciona el nivel que se ajuste a tus objetivos y comienza tu evaluación profesional</p>
+        </div>
+
+        <div class="planes-grid">
+            <div class="plan-card fade-in">
+                <div class="plan-name">Plan 1</div>
+                <div class="plan-capital">$5M</div>
+                <div class="plan-cost">Prueba: <span>$100.000 COP</span></div>
+                <ul class="plan-features">
+                    <li><i class="fas fa-check"></i> Capital fondeado real</li>
+                    <li><i class="fas fa-check"></i> 40% de utilidades</li>
+                    <li><i class="fas fa-check"></i> Retiros semanales</li>
+                    <li><i class="fas fa-check"></i> Auditoría personalizada</li>
+                </ul>
+                <a href="https://t.me/fondoprobet" class="plan-btn">Seleccionar Plan</a>
+            </div>
+
+            <div class="plan-card recommended fade-in">
+                <div class="recommended-badge">RECOMENDADO</div>
+                <div class="plan-name">Plan 2</div>
+                <div class="plan-capital">$10M</div>
+                <div class="plan-cost">Prueba: <span>$200.000 COP</span></div>
+                <ul class="plan-features">
+                    <li><i class="fas fa-check"></i> Capital fondeado real</li>
+                    <li><i class="fas fa-check"></i> 40% de utilidades</li>
+                    <li><i class="fas fa-check"></i> Retiros semanales</li>
+                    <li><i class="fas fa-check"></i> Auditoría personalizada</li>
+                </ul>
+                <a href="https://t.me/fondoprobet" class="plan-btn">Seleccionar Plan</a>
+            </div>
+
+            <div class="plan-card fade-in">
+                <div class="plan-name">Plan 3</div>
+                <div class="plan-capital">$20M</div>
+                <div class="plan-cost">Prueba: <span>$400.000 COP</span></div>
+                <ul class="plan-features">
+                    <li><i class="fas fa-check"></i> Capital fondeado real</li>
+                    <li><i class="fas fa-check"></i> 40% de utilidades</li>
+                    <li><i class="fas fa-check"></i> Retiros semanales</li>
+                    <li><i class="fas fa-check"></i> Auditoría personalizada</li>
+                </ul>
+                <a href="https://t.me/fondoprobet" class="plan-btn">Seleccionar Plan</a>
+            </div>
+
+            <div class="plan-card fade-in">
+                <div class="plan-name">Plan 4</div>
+                <div class="plan-capital">$50M</div>
+                <div class="plan-cost">Prueba: <span>$1.000.000 COP</span></div>
+                <ul class="plan-features">
+                    <li><i class="fas fa-check"></i> Capital fondeado real</li>
+                    <li><i class="fas fa-check"></i> 40% de utilidades</li>
+                    <li><i class="fas fa-check"></i> Retiros semanales</li>
+                    <li><i class="fas fa-check"></i> Auditoría personalizada</li>
+                </ul>
+                <a href="https://t.me/fondoprobet" class="plan-btn">Seleccionar Plan</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- REQUISITOS -->
+    <section id="requisitos">
+        <div class="section-header fade-in">
+            <span class="section-badge">EVALUACIÓN PROFESIONAL</span>
+            <h2>Requisitos de la Prueba de Fondeo</h2>
+            <p>Cumple estas reglas durante 30 días consecutivos para ser fondeado</p>
+        </div>
+
+        <div class="requisitos-grid">
+            <div class="requisito-card fade-in">
+                <div class="number">01</div>
+                <h3>Rentabilidad Diaria</h3>
+                <p>Generar +3% diario durante 30 días consecutivos con gestión responsable del capital asignado.</p>
+            </div>
+            <div class="requisito-card fade-in">
+                <div class="number">02</div>
+                <h3>Cuotas Mínimas</h3>
+                <p>Apostar exclusivamente en cuotas iguales o mayores a 1.20 para garantizar valor real en cada pronóstico.</p>
+            </div>
+            <div class="requisito-card fade-in">
+                <div class="number">03</div>
+                <h3>Plataforma Oficial</h3>
+                <p>Operar únicamente en Rushbet Colombia con tu cuenta personal verificada para auditoría transparente.</p>
+            </div>
+            <div class="requisito-card fade-in">
+                <div class="number">04</div>
+                <h3>Depósito Inicial</h3>
+                <p>Realizar un depósito inicial según tu plan en tu propia cuenta para evaluación con capital real.</p>
+            </div>
+            <div class="requisito-card fade-in">
+                <div class="number">05</div>
+                <h3>Gestión de Riesgo</h3>
+                <p>No arriesgar más del 20% del bank en una sola apuesta para proteger el capital operativo.</p>
+            </div>
+            <div class="requisito-card fade-in">
+                <div class="number">06</div>
+                <h3>Disciplina Total</h3>
+                <p>Cualquier infracción a estas reglas elimina automáticamente tu participación en la prueba de fondeo.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ESCALAMIENTO -->
+    <section>
+        <div class="section-header fade-in">
+            <span class="section-badge">CRECIMIENTO PROFESIONAL</span>
+            <h2>Escalamiento de Capital</h2>
+            <p>A medida que demuestres consistencia, aumenta tu capital y porcentaje de participación</p>
+        </div>
+
+        <div class="escalamiento-table fade-in">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Nivel</th>
+                        <th>Capital Fondeado</th>
+                        <th>Meta Mensual</th>
+                        <th>Requisito</th>
+                        <th>Tu %</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><span class="nivel-badge">Nivel 1</span></td>
+                        <td class="capital-cell">$5M COP</td>
+                        <td>+15%</td>
+                        <td>Aprobar prueba</td>
+                        <td><strong>40%</strong></td>
+                    </tr>
+                    <tr>
+                        <td><span class="nivel-badge">Nivel 2</span></td>
+                        <td class="capital-cell">$10M COP</td>
+                        <td>+15%</td>
+                        <td>2 meses consistentes</td>
+                        <td><strong>45%</strong></td>
+                    </tr>
+                    <tr>
+                        <td><span class="nivel-badge">Nivel 3</span></td>
+                        <td class="capital-cell">$20M COP</td>
+                        <td>+15%</td>
+                        <td>4 meses consistentes</td>
+                        <td><strong>50%</strong></td>
+                    </tr>
+                    <tr>
+                        <td><span class="nivel-badge">Nivel 4</span></td>
+                        <td class="capital-cell">$50M COP</td>
+                        <td>+10%</td>
+                        <td>6 meses consistentes</td>
+                        <td><strong>55%</strong></td>
+                    </tr>
+                    <tr>
+                        <td><span class="nivel-badge">Nivel 5</span></td>
+                        <td class="capital-cell">$100M COP</td>
+                        <td>+8%</td>
+                        <td>12 meses élite</td>
+                        <td><strong>60%</strong></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- PROGRAMA REFERIDOS -->
+    <section>
+        <div class="section-header fade-in">
+            <span class="section-badge">PROGRAMA ESPECIAL</span>
+            <h2>Programa de Referidos</h2>
+            <p>Invita a 3 amigos y obtén tu prueba completamente GRATIS</p>
+        </div>
+
+        <div class="referidos-content fade-in">
+            <h3>Prueba GRATIS</h3>
+            <p style="color: var(--gris); margin-bottom: 2rem;">¿Conoces otros pronosticadores talentosos? Comparte la oportunidad y obtén beneficios extraordinarios</p>
+            
+            <div class="referidos-steps">
+                <div class="step-item">
+                    <div class="step-icon">
+                        <i class="fas fa-share-alt"></i>
+                    </div>
+                    <p>Comparte la oportunidad</p>
+                </div>
+                <div class="step-arrow">→</div>
+                <div class="step-item">
+                    <div class="step-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <p>3 amigos se registran</p>
+                </div>
+                <div class="step-arrow">→</div>
+                <div class="step-item">
+                    <div class="step-icon">
+                        <i class="fas fa-check-circle"></i>
+                    </div>
+                    <p>Confirman su pago</p>
+                </div>
+                <div class="step-arrow">→</div>
+                <div class="step-item">
+                    <div class="step-icon">
+                        <i class="fas fa-gift"></i>
+                    </div>
+                    <p>Prueba GRATIS para ti</p>
+                </div>
+            </div>
+
+            <p style="color: var(--verde); font-weight: 600; font-size: 1.1rem;">Una vez tus 3 invitados confirmen su pago, recibirás acceso inmediato sin costo al plan de fondeo</p>
+        </div>
+    </section>
+
+    <!-- CTA FINAL -->
+    <section>
+        <div class="cta-final fade-in">
+            <h2>¿Tienes lo Necesario para Ser Fondeado?</h2>
+            <p>No necesitas suerte. Solo disciplina, estrategia y decisión. Los cupos son limitados.</p>
+            <a href="https://t.me/fondoprobet" class="cta-final-btn">Quiero hacer la prueba y demostrar mi talento</a>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq">
+        <div class="section-header fade-in">
+            <span class="section-badge">DUDAS FRECUENTES</span>
+            <h2>Preguntas Frecuentes</h2>
+            <p>Resolvemos las dudas más comunes sobre el Fondo ProBet</p>
+        </div>
+
+        <div class="faq-container">
+            <div class="faq-item fade-in">
+                <div class="faq-question">
+                    <h4>¿Qué es exactamente el Fondo ProBet?</h4>
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+                <div class="faq-answer">
+                    <p>Es un programa de fondeo profesional para pronosticadores deportivos. Seleccionamos a los mejores para que operen con capital real del fondo, ganando un porcentaje de las utilidades sin tener que invertir grandes sumas de dinero.</p>
+                </div>
+            </div>
+
+            <div class="faq-item fade-in">
+                <div class="faq-question">
+                    <h4>¿Debo invertir dinero para participar?</h4>
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+                <div class="faq-answer">
+                    <p>No necesitas capital propio para operar, pero sí debes pagar la prueba de fondeo, que tiene un costo según el plan elegido (desde $100.000 COP). Ese pago cubre la auditoría, supervisión y evaluación profesional de tu desempeño.</p>
+                </div>
+            </div>
+
+            <div class="faq-item fade-in">
+                <div class="faq-question">
+                    <h4>¿Dónde se realizan las apuestas?</h4>
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+                <div class="faq-answer">
+                    <p>Todas las operaciones deben hacerse exclusivamente en Rushbet Colombia, desde tu propia cuenta. Esto garantiza total transparencia y trazabilidad de cada movimiento.</p>
+                </div>
+            </div>
+
+            <div class="faq-item fade-in">
+                <div class="faq-question">
+                    <h4>¿Cómo se evalúa mi rendimiento?</h4>
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+                <div class="faq-answer">
+                    <p>Durante 30 días consecutivos debes lograr un rendimiento diario del 3%, usar cuotas mayores o iguales a 1.20, y no arriesgar más del 20% del bank por apuesta. Nuestro sistema audita tu actividad diariamente. Si cumples los parámetros, obtienes la cuenta fondeada oficial.</p>
+                </div>
+            </div>
+
+            <div class="faq-item fade-in">
+                <div class="faq-question">
+                    <h4>¿Cuánto puedo ganar si paso la prueba?</h4>
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+                <div class="faq-answer">
+                    <p>Comienzas con una cuenta fondeada (por ejemplo, $5 o $10 millones) y recibes el 40% de las ganancias generadas cada semana. Los pagos se realizan todos los lunes, sin demoras ni comisiones ocultas. A medida que avances, tu participación puede llegar hasta el 60%.</p>
+                </div>
+            </div>
+
+            <div class="faq-item fade-in">
+                <div class="faq-question">
+                    <h4>¿Puedo escalar mi cuenta fondeada?</h4>
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+                <div class="faq-answer">
+                    <p>Sí. Si demuestras consistencia y buena gestión del riesgo, podrás acceder a niveles de capital más altos (hasta $100 millones COP) y aumentar tu porcentaje de participación en las utilidades.</p>
+                </div>
+            </div>
+
+            <div class="faq-item fade-in">
+                <div class="faq-question">
+                    <h4>¿Es legal participar en este programa?</h4>
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+                <div class="faq-answer">
+                    <p>Totalmente. Rushbet es una plataforma autorizada por Coljuegos, y el Fondo ProBet actúa como una entidad de inversión y gestión de talento deportivo sin realizar apuestas por terceros.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Fondo<span style="color: var(--verde);">ProBet</span></h3>
+                <p>El primer programa de fondeo profesional para pronosticadores deportivos en Colombia.</p>
+                <div class="social-icons">
+                    <a href="https://t.me/fondoprobet"><i class="fab fa-telegram"></i></a>
+                    <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-section">
+                <h3>Enlaces Rápidos</h3>
+                <a href="#que-es">Qué es ProBet</a>
+                <a href="#beneficios">Beneficios</a>
+                <a href="#planes">Planes</a>
+                <a href="#requisitos">Requisitos</a>
+            </div>
+
+            <div class="footer-section">
+                <h3>Programa</h3>
+                <a href="#faq">Preguntas Frecuentes</a>
+                <a href="#">Términos y Condiciones</a>
+                <a href="#">Política de Privacidad</a>
+                <a href="#">Contacto</a>
+            </div>
+
+            <div class="footer-section">
+                <h3>Contacto</h3>
+                <p><i class="fas fa-map-marker-alt" style="color: var(--verde); margin-right: 0.5rem;"></i> Colombia</p>
+                <p><i class="fas fa-envelope" style="color: var(--verde); margin-right: 0.5rem;"></i> info@fondoprobet.com</p>
+                <p><i class="fab fa-telegram" style="color: var(--verde); margin-right: 0.5rem;"></i> @fondoprobet</p>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2025 Fondo ProBet. Todos los derechos reservados.</p>
+            <p style="margin-top: 1rem; font-size: 0.85rem; color: #666;">Los ejemplos de rentabilidad mencionados son proyecciones teóricas basadas en desempeño pasado y no constituyen garantía de beneficio futuro. Participar implica asumir los riesgos propios de la gestión de apuestas deportivas.</p>
+        </div>
+    </footer>
+
+    <script>
+        // MENÚ RESPONSIVE
+        const menuToggle = document.querySelector('.menu-toggle');
+        const navLinks = document.querySelector('.nav-links');
+
+        menuToggle.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+            menuToggle.classList.toggle('active');
+        });
+
+        // Cerrar menú al hacer clic en un enlace
+        document.querySelectorAll('.nav-links a').forEach(link => {
+            link.addEventListener('click', () => {
+                navLinks.classList.remove('active');
+                menuToggle.classList.remove('active');
+            });
+        });
+
+        // FAQ ACCORDION
+        const faqItems = document.querySelectorAll('.faq-item');
+
+        faqItems.forEach(item => {
+            const question = item.querySelector('.faq-question');
+            question.addEventListener('click', () => {
+                const isActive = item.classList.contains('active');
+                
+                faqItems.forEach(faq => faq.classList.remove('active'));
+                
+                if (!isActive) {
+                    item.classList.add('active');
+                }
+            });
+        });
+
+        // ANIMACIONES DE SCROLL
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -100px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+
+        // SMOOTH SCROLL
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // NAVBAR SCROLL EFFECT
+        let lastScroll = 0;
+        const nav = document.querySelector('nav');
+
+        window.addEventListener('scroll', () => {
+            const currentScroll = window.pageYOffset;
+            
+            if (currentScroll > 100) {
+                nav.style.boxShadow = '0 5px 20px rgba(0, 255, 136, 0.1)';
+            } else {
+                nav.style.boxShadow = 'none';
+            }
+            
+            lastScroll = currentScroll;
+        });
+    </script>
+
+
+            <script>// Write JavaScript here</script>
+        
+    
+</body>
